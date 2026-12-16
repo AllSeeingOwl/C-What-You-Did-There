@@ -23,7 +23,27 @@ No clips are hosted or shared. The tape only points to them.
 
 ## Try it
 
-**Live at https://allseeingowl.github.io/C-What-You-Did-There/** · the code is in [`app/`](app/). It runs entirely in your browser: browse, collect, play along and write tapes, then share them as a link or file. There are no accounts yet, so everything is saved on your own device. See [`docs/building.md`](docs/building.md) for how to run it and put it online.
+**Open the live website:** https://allseeingowl.github.io/C-What-You-Did-There/
+
+No account or installation is required. It runs entirely in your browser: browse, collect, play along and
+write tapes, then share them as a link or file. Your saved tapes stay on the device where you created them.
+
+To run the source code locally, use Node.js 22 or later:
+
+```bash
+cd app
+npm install
+npm run dev
+```
+
+Open the address printed in the terminal, usually `http://localhost:5173`. Full setup and deployment
+instructions are in [`docs/building.md`](docs/building.md).
+
+## Where the pieces come from
+
+Side C does not store or distribute radio, TV, film, video or music clips. A tape maker chooses official
+public web pages or sources for each piece, and collectors find and play those pieces themselves. The
+website stores the tape's instructions, timings and notes, not the media.
 
 ## What's in this repo
 
